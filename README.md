@@ -31,4 +31,4 @@
 | Lua        | Andre Medeiros Silva<br>Denju Gabriel da Silva Lira<br>Lucas Gabryel Silva de Holanda          | [github](https://github.com/Andremdrs77/2026-2-Bimestre-1-Atividade-3) | 02#03 - 04/11/2026 |
 | Rust       | [Julia Rafaelly Siqueira de Lima](https://github.com/JuliaRafaellySdL/)<br>[Lidia Rebeka da Silva Fernandes](https://github.com/rebekafernandes-cyber/)<br>[Lyonara da Silva Camelo](https://github.com/Lyonara/)  | [github](https://github.com/JuliaRafaellySdL/2026-2-Bimestre-1-Atividade-3-Rust) | 08#05 - 04/11/2026 |
 | Typescript | Arkângelo Maycon Ashley da Silva Barbosa<br>Jadson de Medeiros Souza<br>Luiz Rodrigues da Silveira Neto | [github](https://github.com/Arkangelo00/2026-2-Bimestre-1-Atividade-3) | 05 |
-
+| Zig        | Adriel Lucas Vasconcelos do Nascimento| [github](https://github.com/QWERT12345Xeno/2026-2-Bimestre-1-Atividade-3) | A definir |
